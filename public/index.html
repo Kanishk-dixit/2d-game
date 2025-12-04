@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiplayer Shooter - By Kanishk Dixit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎮 MULTIPLAYER SHOOTER</h1>
+      <div class="stats">
+        <span id="playerCount">Players: 0</span>
+        <span id="score">Score: 0</span>
+        <span id="health">Health: 100</span>
+      </div>
+    </div>
+    
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    
+    <div class="controls">
+      <h3>Controls:</h3>
+      <p><strong>WASD</strong> - Move</p>
+      <p><strong>Mouse</strong> - Aim</p>
+      <p><strong>Click</strong> - Shoot</p>
+    </div>
+    
+    <div class="info">
+      <p>Created by <strong>Kanishk Dixit</strong></p>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
